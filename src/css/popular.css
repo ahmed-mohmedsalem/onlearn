@@ -1,0 +1,165 @@
+:root {
+    --brand-color2: #FD661F;
+    --brand-color: #0B7077;
+    --brand-color3: rgba(37, 38, 65, 1);
+}
+.popular {
+    margin-top: 180px;
+}
+.categories {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 65px 10px;
+    list-style: none;
+    padding: 0px !important;
+}
+
+.categories .category {
+    width: fit-content;
+    color: rgba(129, 140, 150, 1);
+    padding: 10px 20px;
+    margin: 0px 30px;
+    border: solid 1px rgba(196, 196, 196, 1);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.selected {
+    color: white !important;
+    background-color: var(--brand-color);
+}
+
+.courses {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.courses .course {
+    width: 23%;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    padding: 0px !important;
+    margin-bottom: 30px;
+    box-shadow: 2px 5px 20px 5px #0b70772b;
+}
+.course .div {
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+@media (max-width: 1200px) {
+    .courses .course {
+        width: 30%;
+    }
+    .categories .category {
+            margin: 0px 10px;
+    }
+}
+@media (max-width: 1000px) {
+    .courses .course {
+        width: 45%;
+    }
+    .categories .category {
+        padding: 5px;
+        margin: 0px 5px;
+    }
+}
+@media (max-width: 780px) {
+    .courses .course {
+        width: 100%;
+    }
+    .categories .category {
+        padding: 5px 2px;
+        margin: 0px 2px;
+        font-size: 10px;
+    }
+}
+.course img {
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    -webkit-border-radius: 15px 15px 0px 0px;
+    -moz-border-radius: 15px 15px 0px 0px;
+    -ms-border-radius: 15px 15px 0px 0px;
+    -o-border-radius: 15px 15px 0px 0px;
+}
+.info {
+    padding: 20px;
+    text-align: start;
+}
+.info .date {
+    font-family: "Raleway", sans-serif;
+    font-size: 12px;
+    padding-top: 15px;
+    color: #7c7c7c;
+}
+.info .title {
+    font-size: larger;
+    padding: 10px 0;
+}
+.info .des {
+    font-size: 12px;
+    padding-bottom: 20px;
+}
+.info >div {
+    display: flex;
+    justify-content: space-between;
+}
+.info .newPrice {
+    color: var(--brand-color2);
+    margin-right: 10px;
+    font-weight: 700;
+}
+.info .price {
+    text-decoration: line-through;
+    color: #7c7c7c;
+}
+.info button {
+    background-color: var(--brand-color);
+    padding: 5px 12px;
+    color: white;
+    font-size: 12px;
+    border: none;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+}
+.students {
+    padding: 10px;
+    width: 240px;
+    align-self: center;
+    background-color: #eee;
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.clints {
+    display: flex;
+}
+.student .clints img {
+    margin-left: -15px;
+    width: 30px;
+    height: 30px;
+}
+.students span {
+    font-family: "Raleway", sans-serif;
+    margin-left: -15px;
+}

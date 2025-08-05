@@ -1,0 +1,53 @@
+:root {
+    --brand-color2: #FD661F;
+    --brand-color: #0B7077;
+    --brand-color3: rgba(37, 38, 65, 1);
+}
+.benefitsContent {
+    margin-top: 150px;
+}
+.benefitsContent >div {
+    width: 48%;
+    padding: 20px;
+}
+.benefitsContent .benefits div div,
+.benefitsContent .training div div{
+    align-items: center;
+}
+.benefitsContent span {
+    color: var(--brand-color);
+    background-color: #d2e6e4;
+    padding: 5px 10px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.benefitsContent >div >img {
+    max-width: 100%;
+    box-shadow: 1px 1px 20px 1px #0b70771c;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+}
+.benefitsContent h2 {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    color: #0B7077;
+}
+@media (max-width: 1000px) {
+    .benefitsContent >div {
+    width: 100%;
+    padding: 40px;
+}
+}
+
+@media (max-width: 780px) {
+    .benefitsContent >div {
+    width: 100%;
+    padding: 10px;
+}
+}

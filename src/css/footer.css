@@ -1,0 +1,14 @@
+
+footer {
+    background-color: rgb(161, 207, 202) !important;
+}
+footer .btn {
+    background-color: #0B7077;
+}
+
+footer p {
+    color: #0B7077;
+}
+footer h6 {
+    color: #01565c;
+}

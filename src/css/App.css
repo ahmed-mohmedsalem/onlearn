@@ -1,0 +1,16 @@
+.App {
+  text-align: center;
+}
+
+.orangeTitle,
+.blueTitle {
+    font-size: 60px;
+    
+}
+.orangeTitle {
+    color: var(--brand-color2);
+}
+.blueTitle {
+    color: var(--brand-color);
+}
+
